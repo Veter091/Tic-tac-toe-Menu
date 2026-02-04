@@ -1,11 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-tac-toe</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="content">
+      <section class="new-game container">
+        <div class="image">
+          <img
+            src="./images/cross.svg"
+            alt="Cross"
+            class="tic-tac-toe-image1"
+            width="32"
+            height="32"
+            loading="lazy"
+          />
+          <img
+            src="./images/zero.svg"
+            alt="Zero"
+            class="tic-tac-toe-image2"
+            width="32"
+            height="32"
+            loading="lazy"
+          />
+        </div>
+        <div class="pick-mark">
+          <h1>PICK PLAYER 1’S MARK</h1>
+          <div class="pick-mark-button">
+            <button class="pick-cross button-alternate" type="button">
+              <img
+                src="./images/cross-alternate.svg"
+                alt="Cross-alternate"
+                class="button-image"
+                width="32"
+                height="32"
+                loading="lazy"
+              />
+            </button>
+            <button class="pick-zero is-current button-alternate" type="button">
+              <img
+                src="./images/zero-alternate.svg"
+                alt="Zero-alternate"
+                class="button-image"
+                width="32"
+                height="32"
+                loading="lazy"
+              />
+            </button>
+          </div>
+          <div class="pick-mark-text">REMEMBER : X GOES FIRST</div>
+        </div>
+        <div class="button-play">
+          <button class="button-play-CPU button button-yellow" type="button">
+            NEW GAME (VS CPU)
+          </button>
+          <button class="button-play-player button button-blue" type="button">
+            NEW GAME (VS PLAYER)
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
